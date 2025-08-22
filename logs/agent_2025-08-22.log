@@ -1,0 +1,415 @@
+2025-08-22T13:15:22.476198+0100 | INFO     | src.core.email_agent:execute_action:44 - Starting email automation: 'Send test email to test@example.com saying Hello from the automation agent' on gmail
+2025-08-22T13:15:22.476633+0100 | INFO     | src.core.email_agent:execute_action:58 - Parsing instruction with LLM...
+2025-08-22T13:15:23.722536+0100 | INFO     | src.core.interpreter:_parse_email_instruction:78 - Gemini response: ```json
+{"recipient": "test@example.com", "subject": "Test Email", "body": "Hello from the automation agent", "cc": [], "bcc": [], "attachments": []}
+```
+2025-08-22T13:15:23.722808+0100 | INFO     | src.core.email_agent:execute_action:60 - Parsed email data: {'recipient': 'test@example.com', 'subject': 'Test Email', 'body': 'Hello from the automation agent', 'cc': [], 'bcc': [], 'attachments': []}
+2025-08-22T13:15:23.722968+0100 | INFO     | src.core.email_agent:execute_action:63 - Authenticating with gmail...
+2025-08-22T13:15:23.723116+0100 | INFO     | src.providers.gmail:authenticate:43 - Mock Gmail authentication - assuming user is already logged in
+2025-08-22T13:15:23.723255+0100 | INFO     | src.core.email_agent:execute_action:72 - Generating action steps for gmail...
+2025-08-22T13:15:23.723449+0100 | INFO     | src.providers.gmail:generate_action_steps:157 - Generated 12 Gmail action steps
+2025-08-22T13:15:23.723568+0100 | INFO     | src.core.email_agent:execute_action:76 - Launching browser...
+2025-08-22T13:15:24.136362+0100 | ERROR    | src.core.browser:launch_browser:91 - Failed to launch browser: BrowserType.launch() got an unexpected keyword argument 'user_agent'
+2025-08-22T13:15:24.136848+0100 | ERROR    | src.core.email_agent:execute_action:94 - Email automation failed: BrowserType.launch() got an unexpected keyword argument 'user_agent'
+2025-08-22T13:15:24.155013+0100 | INFO     | src.core.browser:close_browser:313 - Browser closed successfully
+2025-08-22T13:23:53.105473+0100 | INFO     | src.core.email_agent:execute_action:44 - Starting email automation: 'Send test email to test@example.com saying Hello from the automation agent' on gmail
+2025-08-22T13:23:53.105941+0100 | INFO     | src.core.email_agent:execute_action:58 - Parsing instruction with LLM...
+2025-08-22T13:23:54.343716+0100 | INFO     | src.core.interpreter:_parse_email_instruction:78 - Gemini response: ```json
+{"recipient": "test@example.com", "subject": "Test Email", "body": "Hello from the automation agent", "cc": [], "bcc": [], "attachments": []}
+```
+2025-08-22T13:23:54.344490+0100 | INFO     | src.core.email_agent:execute_action:60 - Parsed email data: {'recipient': 'test@example.com', 'subject': 'Test Email', 'body': 'Hello from the automation agent', 'cc': [], 'bcc': [], 'attachments': []}
+2025-08-22T13:23:54.345084+0100 | INFO     | src.core.email_agent:execute_action:63 - Authenticating with gmail...
+2025-08-22T13:23:54.345620+0100 | INFO     | src.providers.gmail:authenticate:43 - Mock Gmail authentication - assuming user is already logged in
+2025-08-22T13:23:54.346116+0100 | INFO     | src.core.email_agent:execute_action:72 - Generating action steps for gmail...
+2025-08-22T13:23:54.346802+0100 | INFO     | src.providers.gmail:generate_action_steps:157 - Generated 12 Gmail action steps
+2025-08-22T13:23:54.347258+0100 | INFO     | src.core.email_agent:execute_action:76 - Launching browser...
+2025-08-22T13:24:05.900724+0100 | INFO     | src.core.browser:launch_browser:79 - Loading cookies from mail.google.com.cookies.json
+2025-08-22T13:24:05.958511+0100 | INFO     | src.core.browser:launch_browser:84 - Loaded 26 cookies
+2025-08-22T13:24:05.960412+0100 | INFO     | src.core.browser:launch_browser:88 - Browser chromium launched successfully
+2025-08-22T13:24:05.960605+0100 | INFO     | src.core.email_agent:execute_action:80 - Executing 12 action steps...
+2025-08-22T13:24:05.960766+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 1/12: Load Gmail authentication cookies
+2025-08-22T13:24:05.960905+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Load Gmail authentication cookies
+2025-08-22T13:24:05.969582+0100 | INFO     | src.core.browser:load_cookies:294 - Loaded 26 cookies from mail.google.com.cookies.json
+2025-08-22T13:24:05.969917+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Load Gmail authentication cookies
+2025-08-22T13:24:05.970160+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Load Gmail authentication cookies
+2025-08-22T13:24:05.970413+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 2/12: Navigate to Gmail
+2025-08-22T13:24:05.970713+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Navigate to Gmail
+2025-08-22T13:24:05.970855+0100 | INFO     | src.core.browser:navigate_to:100 - Navigating to: https://mail.google.com
+2025-08-22T13:24:17.661697+0100 | INFO     | src.core.browser:navigate_to:102 - Successfully navigated to: https://mail.google.com
+2025-08-22T13:24:17.661991+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Navigate to Gmail
+2025-08-22T13:24:17.662200+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Navigate to Gmail
+2025-08-22T13:24:17.662355+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 3/12: Wait for Gmail to load
+2025-08-22T13:24:17.662494+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Wait for Gmail to load
+2025-08-22T13:24:20.665169+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Wait for Gmail to load
+2025-08-22T13:24:20.665469+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Wait for Gmail to load
+2025-08-22T13:24:20.665640+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 4/12: Click compose button
+2025-08-22T13:24:20.665779+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Click compose button
+2025-08-22T13:24:30.670091+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for div[gh='cm']: Page.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("div[gh='cm']")
+
+2025-08-22T13:24:40.672507+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for div[gh='cm']: Page.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("text=div[gh='cm']")
+
+2025-08-22T13:24:40.672707+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for div[gh='cm']: object NoneType can't be used in 'await' expression
+2025-08-22T13:24:40.676869+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-22T13:24:41.531283+0100 | INFO     | src.core.browser:take_screenshot:229 - Screenshot saved to: screenshots/error_click_div[gh='cm'].png
+2025-08-22T13:24:41.531581+0100 | INFO     | src.core.email_agent:_execute_step_with_retries:180 - Trying fallback selector: [data-tooltip='Compose']
+2025-08-22T13:24:41.621856+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Click compose button
+2025-08-22T13:24:51.623891+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for [data-tooltip='Compose']: Page.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("[data-tooltip='Compose']")
+
+2025-08-22T13:24:51.624072+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for [data-tooltip='Compose']: object NoneType can't be used in 'await' expression
+2025-08-22T13:24:51.629265+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for [data-tooltip='Compose']: Page.click: InvalidSelectorError: Error while parsing selector `button[name*='[data-tooltip='Compose']']` - unexpected symbol "C" at position 29 during parsing attribute value
+    at syntaxError (<anonymous>:1687:11)
+    at readAttribute (<anonymous>:1819:7)
+    at parseAttributeSelector (<anonymous>:1832:28)
+    at Object.queryAll (<anonymous>:4716:22)
+    at InjectedScript._queryEngineAll (<anonymous>:6558:49)
+    at InjectedScript.querySelectorAll (<anonymous>:6545:30)
+    at eval (eval at evaluate (:291:30), <anonymous>:2:35)
+    at UtilityScript.evaluate (<anonymous>:293:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+Call log:
+  - waiting for locator("role=button[name*='[data-tooltip='Compose']']")
+
+2025-08-22T13:24:51.632720+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-22T13:24:52.447540+0100 | INFO     | src.core.browser:take_screenshot:229 - Screenshot saved to: screenshots/error_click_[data-tooltip='Compose'].png
+2025-08-22T13:24:52.447793+0100 | INFO     | src.core.email_agent:_execute_step_with_retries:180 - Trying fallback selector: text=Compose
+2025-08-22T13:24:52.447961+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Click compose button
+2025-08-22T13:24:52.642339+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Click compose button
+2025-08-22T13:24:52.642608+0100 | INFO     | src.core.email_agent:_execute_step_with_retries:186 - Fallback selector worked: text=Compose
+2025-08-22T13:24:52.642748+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Click compose button
+2025-08-22T13:24:52.642870+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 5/12: Wait for compose dialog to open
+2025-08-22T13:24:52.642988+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Wait for compose dialog to open
+2025-08-22T13:24:54.647652+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Wait for compose dialog to open
+2025-08-22T13:24:54.647960+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Wait for compose dialog to open
+2025-08-22T13:24:54.648156+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 6/12: Fill recipient: test@example.com
+2025-08-22T13:24:54.648322+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Fill recipient: test@example.com
+2025-08-22T13:24:59.649852+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for [aria-label='To recipients']: Page.fill: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("[aria-label='To recipients']")
+
+2025-08-22T13:24:59.650085+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for [aria-label='To recipients']: object NoneType can't be used in 'await' expression
+2025-08-22T13:24:59.650216+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for [aria-label='To recipients']: object NoneType can't be used in 'await' expression
+2025-08-22T13:24:59.658258+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-22T13:25:00.923131+0100 | INFO     | src.core.browser:take_screenshot:229 - Screenshot saved to: screenshots/error_fill_[aria-label='To_recipients'].png
+2025-08-22T13:25:00.923907+0100 | INFO     | src.core.email_agent:_execute_step_with_retries:180 - Trying fallback selector: input[role='combobox'][aria-autocomplete='list']
+2025-08-22T13:25:00.924847+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Fill recipient: test@example.com
+2025-08-22T13:26:49.505800+0100 | INFO     | src.core.email_agent:execute_action:44 - Starting email automation: 'Send test email to test@example.com saying Hello from the automation agent' on gmail
+2025-08-22T13:26:49.506252+0100 | INFO     | src.core.email_agent:execute_action:58 - Parsing instruction with LLM...
+2025-08-22T13:26:50.759400+0100 | INFO     | src.core.interpreter:_parse_email_instruction:78 - Gemini response: ```json
+{"recipient": "test@example.com", "subject": "Test Email", "body": "Hello from the automation agent", "cc": [], "bcc": [], "attachments": []}
+```
+2025-08-22T13:26:50.759897+0100 | INFO     | src.core.email_agent:execute_action:60 - Parsed email data: {'recipient': 'test@example.com', 'subject': 'Test Email', 'body': 'Hello from the automation agent', 'cc': [], 'bcc': [], 'attachments': []}
+2025-08-22T13:26:50.760259+0100 | INFO     | src.core.email_agent:execute_action:63 - Authenticating with gmail...
+2025-08-22T13:26:50.760607+0100 | INFO     | src.providers.gmail:authenticate:43 - Mock Gmail authentication - assuming user is already logged in
+2025-08-22T13:26:50.760878+0100 | INFO     | src.core.email_agent:execute_action:72 - Generating action steps for gmail...
+2025-08-22T13:26:50.761269+0100 | INFO     | src.providers.gmail:generate_action_steps:157 - Generated 12 Gmail action steps
+2025-08-22T13:26:50.761524+0100 | INFO     | src.core.email_agent:execute_action:76 - Launching browser...
+2025-08-22T13:26:51.536819+0100 | INFO     | src.core.browser:launch_browser:79 - Loading cookies from mail.google.com.cookies.json
+2025-08-22T13:26:51.545782+0100 | INFO     | src.core.browser:launch_browser:84 - Loaded 26 cookies
+2025-08-22T13:26:51.546367+0100 | INFO     | src.core.browser:launch_browser:88 - Browser chromium launched successfully
+2025-08-22T13:26:51.546574+0100 | INFO     | src.core.email_agent:execute_action:80 - Executing 12 action steps...
+2025-08-22T13:26:51.546747+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 1/12: Load Gmail authentication cookies
+2025-08-22T13:26:51.546902+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Load Gmail authentication cookies
+2025-08-22T13:26:51.558602+0100 | INFO     | src.core.browser:load_cookies:294 - Loaded 26 cookies from mail.google.com.cookies.json
+2025-08-22T13:26:51.559357+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Load Gmail authentication cookies
+2025-08-22T13:26:51.559941+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Load Gmail authentication cookies
+2025-08-22T13:26:51.560508+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 2/12: Navigate to Gmail
+2025-08-22T13:26:51.560739+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Navigate to Gmail
+2025-08-22T13:26:51.560866+0100 | INFO     | src.core.browser:navigate_to:100 - Navigating to: https://mail.google.com
+2025-08-22T13:26:55.211925+0100 | INFO     | src.core.browser:navigate_to:102 - Successfully navigated to: https://mail.google.com
+2025-08-22T13:26:55.212208+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Navigate to Gmail
+2025-08-22T13:26:55.212442+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Navigate to Gmail
+2025-08-22T13:26:55.212612+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 3/12: Wait for Gmail to load
+2025-08-22T13:26:55.212748+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Wait for Gmail to load
+2025-08-22T13:26:58.215680+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Wait for Gmail to load
+2025-08-22T13:26:58.215922+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Wait for Gmail to load
+2025-08-22T13:26:58.216081+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 4/12: Click compose button
+2025-08-22T13:26:58.216224+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Click compose button
+2025-08-22T13:26:58.393841+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Click compose button
+2025-08-22T13:26:58.394198+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Click compose button
+2025-08-22T13:26:58.394654+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 5/12: Wait for compose dialog to open
+2025-08-22T13:26:58.394849+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Wait for compose dialog to open
+2025-08-22T13:27:00.396904+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Wait for compose dialog to open
+2025-08-22T13:27:00.397162+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Wait for compose dialog to open
+2025-08-22T13:27:00.397327+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 6/12: Fill recipient: test@example.com
+2025-08-22T13:27:00.397501+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Fill recipient: test@example.com
+2025-08-22T13:27:03.127293+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Fill recipient: test@example.com
+2025-08-22T13:27:03.128513+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Fill recipient: test@example.com
+2025-08-22T13:27:03.129368+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 7/12: Fill subject: Test Email
+2025-08-22T13:27:03.132321+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Fill subject: Test Email
+2025-08-22T13:27:03.240566+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Fill subject: Test Email
+2025-08-22T13:27:03.240951+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Fill subject: Test Email
+2025-08-22T13:27:03.241153+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 8/12: Fill message body
+2025-08-22T13:27:03.241291+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Fill message body
+2025-08-22T13:27:03.292683+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Fill message body
+2025-08-22T13:27:03.293020+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Fill message body
+2025-08-22T13:27:03.297032+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 9/12: Click send button
+2025-08-22T13:27:03.297232+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Click send button
+2025-08-22T13:27:03.559486+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Click send button
+2025-08-22T13:27:03.559751+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Click send button
+2025-08-22T13:27:03.559924+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 10/12: Send with keyboard shortcut
+2025-08-22T13:27:03.560098+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Send with keyboard shortcut
+2025-08-22T13:27:03.630900+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Send with keyboard shortcut
+2025-08-22T13:27:03.631254+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Send with keyboard shortcut
+2025-08-22T13:27:03.631434+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 11/12: Wait for sent confirmation
+2025-08-22T13:27:03.631587+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Wait for sent confirmation
+2025-08-22T13:27:04.001834+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Wait for sent confirmation
+2025-08-22T13:27:04.002145+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Wait for sent confirmation
+2025-08-22T13:27:04.002314+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 12/12: Final wait to ensure email is sent
+2025-08-22T13:27:04.002448+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Final wait to ensure email is sent
+2025-08-22T13:27:09.006293+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Final wait to ensure email is sent
+2025-08-22T13:27:09.006556+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Final wait to ensure email is sent
+2025-08-22T13:27:09.477572+0100 | INFO     | src.core.browser:take_screenshot:229 - Screenshot saved to: screenshots/final_success.png
+2025-08-22T13:27:09.649435+0100 | INFO     | src.core.browser:close_browser:313 - Browser closed successfully
+2025-08-22T13:29:50.916901+0100 | INFO     | src.core.email_agent:execute_action:44 - Starting email automation: 'Send test email to test@example.com saying Hello from the automation agent' on gmail
+2025-08-22T13:29:50.917344+0100 | INFO     | src.core.email_agent:execute_action:58 - Parsing instruction with LLM...
+2025-08-22T13:29:52.204777+0100 | INFO     | src.core.interpreter:_parse_email_instruction:78 - Gemini response: ```json
+{"recipient": "test@example.com", "subject": "Test Email", "body": "Hello from the automation agent", "cc": [], "bcc": [], "attachments": []}
+```
+2025-08-22T13:29:52.205209+0100 | INFO     | src.core.email_agent:execute_action:60 - Parsed email data: {'recipient': 'test@example.com', 'subject': 'Test Email', 'body': 'Hello from the automation agent', 'cc': [], 'bcc': [], 'attachments': []}
+2025-08-22T13:29:52.205475+0100 | INFO     | src.core.email_agent:execute_action:63 - Authenticating with gmail...
+2025-08-22T13:29:52.205713+0100 | INFO     | src.providers.gmail:authenticate:43 - Mock Gmail authentication - assuming user is already logged in
+2025-08-22T13:29:52.205972+0100 | INFO     | src.core.email_agent:execute_action:72 - Generating action steps for gmail...
+2025-08-22T13:29:52.206260+0100 | INFO     | src.providers.gmail:generate_action_steps:157 - Generated 12 Gmail action steps
+2025-08-22T13:29:52.206513+0100 | INFO     | src.core.email_agent:execute_action:76 - Launching browser...
+2025-08-22T13:29:52.871126+0100 | INFO     | src.core.browser:launch_browser:79 - Loading cookies from mail.google.com.cookies.json
+2025-08-22T13:29:52.881035+0100 | INFO     | src.core.browser:launch_browser:84 - Loaded 26 cookies
+2025-08-22T13:29:52.881309+0100 | INFO     | src.core.browser:launch_browser:88 - Browser chromium launched successfully
+2025-08-22T13:29:52.881496+0100 | INFO     | src.core.email_agent:execute_action:80 - Executing 12 action steps...
+2025-08-22T13:29:52.881674+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 1/12: Load Gmail authentication cookies
+2025-08-22T13:29:52.881838+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Load Gmail authentication cookies
+2025-08-22T13:29:52.893121+0100 | INFO     | src.core.browser:load_cookies:294 - Loaded 26 cookies from mail.google.com.cookies.json
+2025-08-22T13:29:52.893979+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Load Gmail authentication cookies
+2025-08-22T13:29:52.894619+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Load Gmail authentication cookies
+2025-08-22T13:29:52.895204+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 2/12: Navigate to Gmail
+2025-08-22T13:29:52.895620+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Navigate to Gmail
+2025-08-22T13:29:52.895872+0100 | INFO     | src.core.browser:navigate_to:100 - Navigating to: https://mail.google.com
+2025-08-22T13:30:00.630273+0100 | INFO     | src.core.browser:navigate_to:102 - Successfully navigated to: https://mail.google.com
+2025-08-22T13:30:00.630547+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Navigate to Gmail
+2025-08-22T13:30:00.630731+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Navigate to Gmail
+2025-08-22T13:30:00.630876+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 3/12: Wait for Gmail to load
+2025-08-22T13:30:00.631015+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Wait for Gmail to load
+2025-08-22T13:30:03.632875+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Wait for Gmail to load
+2025-08-22T13:30:03.633137+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Wait for Gmail to load
+2025-08-22T13:30:03.633450+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 4/12: Click compose button
+2025-08-22T13:30:03.633615+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Click compose button
+2025-08-22T13:30:13.640225+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for div[gh='cm']: Page.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("div[gh='cm']")
+
+2025-08-22T13:30:23.646159+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for div[gh='cm']: Page.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("text=div[gh='cm']")
+
+2025-08-22T13:30:23.646386+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for div[gh='cm']: object NoneType can't be used in 'await' expression
+2025-08-22T13:30:23.654275+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-22T13:30:24.980647+0100 | INFO     | src.core.browser:take_screenshot:229 - Screenshot saved to: screenshots/error_click_div[gh='cm'].png
+2025-08-22T13:30:24.980950+0100 | INFO     | src.core.email_agent:_execute_step_with_retries:180 - Trying fallback selector: [data-tooltip='Compose']
+2025-08-22T13:30:24.981989+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Click compose button
+2025-08-22T13:30:34.984354+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for [data-tooltip='Compose']: Page.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("[data-tooltip='Compose']")
+
+2025-08-22T13:30:34.984559+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for [data-tooltip='Compose']: object NoneType can't be used in 'await' expression
+2025-08-22T13:30:34.990740+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for [data-tooltip='Compose']: Page.click: InvalidSelectorError: Error while parsing selector `button[name*='[data-tooltip='Compose']']` - unexpected symbol "C" at position 29 during parsing attribute value
+    at syntaxError (<anonymous>:1687:11)
+    at readAttribute (<anonymous>:1819:7)
+    at parseAttributeSelector (<anonymous>:1832:28)
+    at Object.queryAll (<anonymous>:4716:22)
+    at InjectedScript._queryEngineAll (<anonymous>:6558:49)
+    at InjectedScript.querySelectorAll (<anonymous>:6545:30)
+    at eval (eval at evaluate (:291:30), <anonymous>:2:35)
+    at UtilityScript.evaluate (<anonymous>:293:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+Call log:
+  - waiting for locator("role=button[name*='[data-tooltip='Compose']']")
+
+2025-08-22T13:30:34.995061+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-22T13:30:35.788416+0100 | INFO     | src.core.browser:take_screenshot:229 - Screenshot saved to: screenshots/error_click_[data-tooltip='Compose'].png
+2025-08-22T13:30:35.788660+0100 | INFO     | src.core.email_agent:_execute_step_with_retries:180 - Trying fallback selector: text=Compose
+2025-08-22T13:30:35.788850+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Click compose button
+2025-08-22T13:30:35.963587+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Click compose button
+2025-08-22T13:30:35.963878+0100 | INFO     | src.core.email_agent:_execute_step_with_retries:186 - Fallback selector worked: text=Compose
+2025-08-22T13:30:35.964048+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Click compose button
+2025-08-22T13:30:35.964184+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 5/12: Wait for compose dialog to open
+2025-08-22T13:30:35.964307+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Wait for compose dialog to open
+2025-08-22T13:30:37.966487+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Wait for compose dialog to open
+2025-08-22T13:30:37.966730+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Wait for compose dialog to open
+2025-08-22T13:30:37.966884+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 6/12: Fill recipient: test@example.com
+2025-08-22T13:30:37.967149+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Fill recipient: test@example.com
+2025-08-22T13:30:42.968448+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for [aria-label='To recipients']: Page.fill: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("[aria-label='To recipients']")
+
+2025-08-22T13:30:42.968656+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for [aria-label='To recipients']: object NoneType can't be used in 'await' expression
+2025-08-22T13:30:42.968800+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for [aria-label='To recipients']: object NoneType can't be used in 'await' expression
+2025-08-22T13:30:42.973356+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-22T13:30:43.783839+0100 | INFO     | src.core.browser:take_screenshot:229 - Screenshot saved to: screenshots/error_fill_[aria-label='To_recipients'].png
+2025-08-22T13:30:43.784128+0100 | INFO     | src.core.email_agent:_execute_step_with_retries:180 - Trying fallback selector: input[role='combobox'][aria-autocomplete='list']
+2025-08-22T13:30:43.784349+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Fill recipient: test@example.com
+2025-08-22T13:30:48.784997+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for input[role='combobox'][aria-autocomplete='list']: Page.fill: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("input[role='combobox'][aria-autocomplete='list']")
+
+2025-08-22T13:30:48.789526+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for input[role='combobox'][aria-autocomplete='list']: Page.fill: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': 'input[placeholder*="input[role="combobox"][aria-autocomplete="list"]"]' is not a valid selector.
+    at query (<anonymous>:5006:41)
+    at <anonymous>:5016:7
+    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)
+    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5003:17)
+    at SelectorEvaluatorImpl._querySimple (<anonymous>:4883:19)
+    at <anonymous>:4831:29
+    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)
+    at SelectorEvaluatorImpl.query (<anonymous>:4824:19)
+    at Object.query (<anonymous>:5038:44)
+    at <anonymous>:4996:21
+Call log:
+  - waiting for locator("input[placeholder*='input[role='combobox'][aria-autocomplete='list']']")
+
+2025-08-22T13:30:48.793062+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for input[role='combobox'][aria-autocomplete='list']: Page.fill: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': 'input[aria-label*="input[role="combobox"][aria-autocomplete="list"]"]' is not a valid selector.
+    at query (<anonymous>:5006:41)
+    at <anonymous>:5016:7
+    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)
+    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5003:17)
+    at SelectorEvaluatorImpl._querySimple (<anonymous>:4883:19)
+    at <anonymous>:4831:29
+    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)
+    at SelectorEvaluatorImpl.query (<anonymous>:4824:19)
+    at Object.query (<anonymous>:5038:44)
+    at <anonymous>:4996:21
+Call log:
+  - waiting for locator("input[aria-label*='input[role='combobox'][aria-autocomplete='list']']")
+
+2025-08-22T13:30:48.796614+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-22T13:30:49.600389+0100 | INFO     | src.core.browser:take_screenshot:229 - Screenshot saved to: screenshots/error_fill_input[role='combobox'][aria-autocomplete='list'].png
+2025-08-22T13:30:49.600580+0100 | INFO     | src.core.email_agent:_execute_step_with_retries:180 - Trying fallback selector: .aoD input
+2025-08-22T13:30:49.600725+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Fill recipient: test@example.com
+2025-08-22T13:30:54.601881+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for .aoD input: Page.fill: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator(".aoD input")
+
+2025-08-22T13:30:54.602135+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for .aoD input: object NoneType can't be used in 'await' expression
+2025-08-22T13:30:54.602251+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for .aoD input: object NoneType can't be used in 'await' expression
+2025-08-22T13:30:54.608302+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-22T13:30:55.371187+0100 | INFO     | src.core.browser:take_screenshot:229 - Screenshot saved to: screenshots/error_fill_.aoD_input.png
+2025-08-22T13:30:55.371473+0100 | INFO     | src.core.email_agent:_execute_step_with_retries:180 - Trying fallback selector: input[placeholder*='recipients']
+2025-08-22T13:30:55.371695+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Fill recipient: test@example.com
+2025-08-22T13:31:00.374922+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for input[placeholder*='recipients']: Page.fill: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("input[placeholder*='recipients']")
+
+2025-08-22T13:31:00.378946+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for input[placeholder*='recipients']: Page.fill: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': 'input[placeholder*="input[placeholder*="recipients"]"]' is not a valid selector.
+    at query (<anonymous>:5006:41)
+    at <anonymous>:5016:7
+    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)
+    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5003:17)
+    at SelectorEvaluatorImpl._querySimple (<anonymous>:4883:19)
+    at <anonymous>:4831:29
+    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)
+    at SelectorEvaluatorImpl.query (<anonymous>:4824:19)
+    at Object.query (<anonymous>:5038:44)
+    at <anonymous>:4996:21
+Call log:
+  - waiting for locator("input[placeholder*='input[placeholder*='recipients']']")
+
+2025-08-22T13:31:00.382778+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for input[placeholder*='recipients']: Page.fill: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': 'input[aria-label*="input[placeholder*="recipients"]"]' is not a valid selector.
+    at query (<anonymous>:5006:41)
+    at <anonymous>:5016:7
+    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)
+    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5003:17)
+    at SelectorEvaluatorImpl._querySimple (<anonymous>:4883:19)
+    at <anonymous>:4831:29
+    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)
+    at SelectorEvaluatorImpl.query (<anonymous>:4824:19)
+    at Object.query (<anonymous>:5038:44)
+    at <anonymous>:4996:21
+Call log:
+  - waiting for locator("input[aria-label*='input[placeholder*='recipients']']")
+
+2025-08-22T13:31:00.386224+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-22T13:31:01.250506+0100 | INFO     | src.core.browser:take_screenshot:229 - Screenshot saved to: screenshots/error_fill_input[placeholder*='recipients'].png
+2025-08-22T13:31:01.250774+0100 | INFO     | src.core.email_agent:_execute_step_with_retries:180 - Trying fallback selector: textarea[aria-label*='recipients']
+2025-08-22T13:31:01.251004+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Fill recipient: test@example.com
+2025-08-22T13:31:06.252704+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for textarea[aria-label*='recipients']: Page.fill: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("textarea[aria-label*='recipients']")
+
+2025-08-22T13:31:06.257614+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for textarea[aria-label*='recipients']: Page.fill: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': 'input[placeholder*="textarea[aria-label*="recipients"]"]' is not a valid selector.
+    at query (<anonymous>:5006:41)
+    at <anonymous>:5016:7
+    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)
+    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5003:17)
+    at SelectorEvaluatorImpl._querySimple (<anonymous>:4883:19)
+    at <anonymous>:4831:29
+    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)
+    at SelectorEvaluatorImpl.query (<anonymous>:4824:19)
+    at Object.query (<anonymous>:5038:44)
+    at <anonymous>:4996:21
+Call log:
+  - waiting for locator("input[placeholder*='textarea[aria-label*='recipients']']")
+
+2025-08-22T13:31:06.262094+0100 | DEBUG    | src.core.browser:_fill_element:208 - Fill strategy failed for textarea[aria-label*='recipients']: Page.fill: SyntaxError: Failed to execute 'querySelectorAll' on 'Document': 'input[aria-label*="textarea[aria-label*="recipients"]"]' is not a valid selector.
+    at query (<anonymous>:5006:41)
+    at <anonymous>:5016:7
+    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)
+    at SelectorEvaluatorImpl._queryCSS (<anonymous>:5003:17)
+    at SelectorEvaluatorImpl._querySimple (<anonymous>:4883:19)
+    at <anonymous>:4831:29
+    at SelectorEvaluatorImpl._cached (<anonymous>:4793:20)
+    at SelectorEvaluatorImpl.query (<anonymous>:4824:19)
+    at Object.query (<anonymous>:5038:44)
+    at <anonymous>:4996:21
+Call log:
+  - waiting for locator("input[aria-label*='textarea[aria-label*='recipients']']")
+
+2025-08-22T13:31:06.265573+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='recipients']
+2025-08-22T13:31:06.982767+0100 | INFO     | src.core.browser:take_screenshot:229 - Screenshot saved to: screenshots/error_fill_textarea[aria-label*='recipients'].png
+2025-08-22T13:39:59.728087+0100 | INFO     | src.core.email_agent:execute_action:44 - Starting email automation: 'Send test email to test@example.com saying Hello from the automation agent' on gmail
+2025-08-22T13:39:59.728569+0100 | INFO     | src.core.email_agent:execute_action:58 - Parsing instruction with LLM...
+2025-08-22T13:40:01.088369+0100 | INFO     | src.core.interpreter:_parse_email_instruction:78 - Gemini response: ```json
+{"recipient": "test@example.com", "subject": "Test Email", "body": "Hello from the automation agent", "cc": [], "bcc": [], "attachments": []}
+```
+2025-08-22T13:40:01.089165+0100 | INFO     | src.core.email_agent:execute_action:60 - Parsed email data: {'recipient': 'test@example.com', 'subject': 'Test Email', 'body': 'Hello from the automation agent', 'cc': [], 'bcc': [], 'attachments': []}
+2025-08-22T13:40:01.089716+0100 | INFO     | src.core.email_agent:execute_action:63 - Authenticating with gmail...
+2025-08-22T13:40:01.090587+0100 | INFO     | src.providers.gmail:authenticate:43 - Mock Gmail authentication - assuming user is already logged in
+2025-08-22T13:40:01.091542+0100 | INFO     | src.core.email_agent:execute_action:72 - Generating action steps for gmail...
+2025-08-22T13:40:01.092632+0100 | INFO     | src.providers.gmail:generate_action_steps:157 - Generated 12 Gmail action steps
+2025-08-22T13:40:01.093244+0100 | INFO     | src.core.email_agent:execute_action:76 - Launching browser...
+2025-08-22T13:40:05.807133+0100 | INFO     | src.core.browser:launch_browser:79 - Loading cookies from mail.google.com.cookies.json
+2025-08-22T13:40:05.826050+0100 | INFO     | src.core.browser:launch_browser:84 - Loaded 26 cookies
+2025-08-22T13:40:05.826366+0100 | INFO     | src.core.browser:launch_browser:88 - Browser chromium launched successfully
+2025-08-22T13:40:05.826575+0100 | INFO     | src.core.email_agent:execute_action:80 - Executing 12 action steps...
+2025-08-22T13:40:05.826754+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 1/12: Load Gmail authentication cookies
+2025-08-22T13:40:05.826963+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Load Gmail authentication cookies
+2025-08-22T13:40:05.835583+0100 | INFO     | src.core.browser:load_cookies:294 - Loaded 26 cookies from mail.google.com.cookies.json
+2025-08-22T13:40:05.835856+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Load Gmail authentication cookies
+2025-08-22T13:40:05.836059+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Load Gmail authentication cookies
+2025-08-22T13:40:05.836230+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 2/12: Navigate to Gmail
+2025-08-22T13:40:05.836387+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Navigate to Gmail
+2025-08-22T13:40:05.836550+0100 | INFO     | src.core.browser:navigate_to:100 - Navigating to: https://mail.google.com
+2025-08-22T13:40:14.600025+0100 | INFO     | src.core.browser:navigate_to:102 - Successfully navigated to: https://mail.google.com
+2025-08-22T13:40:14.600268+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Navigate to Gmail
+2025-08-22T13:40:14.600442+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Navigate to Gmail
+2025-08-22T13:40:14.600581+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 3/12: Wait for Gmail to load
+2025-08-22T13:40:14.600715+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Wait for Gmail to load
+2025-08-22T13:40:17.603166+0100 | INFO     | src.core.browser:execute_step:141 - Step completed: Wait for Gmail to load
+2025-08-22T13:40:17.603415+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:129 - ✓ Step completed: Wait for Gmail to load
+2025-08-22T13:40:17.603621+0100 | INFO     | src.core.email_agent:_execute_steps_with_recovery:119 - Step 4/12: Click compose button
+2025-08-22T13:40:17.603781+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Click compose button
+2025-08-22T13:40:27.606711+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for div[gh='cm']: Page.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("div[gh='cm']")
+
+2025-08-22T13:40:37.609012+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for div[gh='cm']: Page.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("text=div[gh='cm']")
+
+2025-08-22T13:40:37.609293+0100 | DEBUG    | src.core.browser:_click_element:180 - Click strategy failed for div[gh='cm']: object NoneType can't be used in 'await' expression
+2025-08-22T13:40:37.613332+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-22T13:40:38.428074+0100 | INFO     | src.core.browser:take_screenshot:229 - Screenshot saved to: screenshots/error_click_div[gh='cm'].png
+2025-08-22T13:40:38.428320+0100 | INFO     | src.core.email_agent:_execute_step_with_retries:180 - Trying fallback selector: [data-tooltip='Compose']
+2025-08-22T13:40:38.445782+0100 | INFO     | src.core.browser:execute_step:113 - Executing step: Click compose button

@@ -1,0 +1,9 @@
+aiohttp==3.12.15
+click==8.2.1
+google-genai==1.31.0
+loguru==0.7.3
+playwright==1.54.0
+pydantic==2.11.7
+python-dotenv==1.1.1
+requests==2.32.5
+typing-extensions==4.14.1

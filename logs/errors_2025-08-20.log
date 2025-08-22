@@ -1,0 +1,225 @@
+2025-08-20T11:26:14.572063+0100 | ERROR    | src.core.interpreter:_parse_email_instruction:96 - Error parsing instruction with Gemini: 3 validation errors for EmailInstruction
+recipient
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+subject
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+body
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2025-08-20T11:26:42.173089+0100 | ERROR    | src.core.interpreter:_parse_email_instruction:96 - Error parsing instruction with Gemini: 3 validation errors for EmailInstruction
+recipient
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+subject
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+body
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+2025-08-20T11:33:27.981116+0100 | ERROR    | src.core.browser:execute_step:116 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-20T11:33:38.242742+0100 | ERROR    | src.core.browser:execute_step:116 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-20T11:34:08.390603+0100 | ERROR    | src.core.browser:execute_step:116 - Failed to execute step 'Click compose button': Element not found: text=Compose
+2025-08-20T11:34:28.559283+0100 | ERROR    | src.core.browser:execute_step:116 - Failed to execute step 'Click compose button': Element not found: button[aria-label*='Compose']
+2025-08-20T11:34:38.783959+0100 | ERROR    | src.core.browser:execute_step:116 - Failed to execute step 'Click compose button': Element not found: [data-tooltip*='Compose']
+2025-08-20T11:34:48.959510+0100 | ERROR    | src.core.browser:execute_step:116 - Failed to execute step 'Click compose button': Element not found: [role='button']:has-text('Compose')
+2025-08-20T11:37:24.424427+0100 | ERROR    | src.core.browser:execute_step:116 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-20T11:37:34.601923+0100 | ERROR    | src.core.browser:execute_step:116 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-20T11:38:04.754517+0100 | ERROR    | src.core.browser:execute_step:116 - Failed to execute step 'Click compose button': Element not found: text=Compose
+2025-08-20T11:38:24.898876+0100 | ERROR    | src.core.browser:execute_step:116 - Failed to execute step 'Click compose button': Element not found: button[aria-label*='Compose']
+2025-08-20T11:38:35.087675+0100 | ERROR    | src.core.browser:execute_step:116 - Failed to execute step 'Click compose button': Element not found: [data-tooltip*='Compose']
+2025-08-20T11:39:25.693494+0100 | ERROR    | src.core.browser:execute_step:116 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-20T12:05:46.473671+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[name='to']
+2025-08-20T12:05:51.861341+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[name='to']
+2025-08-20T12:05:57.148448+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='To']
+2025-08-20T12:06:02.439551+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-20T12:06:07.820833+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='recipients']
+2025-08-20T12:06:15.194267+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[name='to']
+2025-08-20T12:06:20.546261+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[name='to']
+2025-08-20T12:06:25.872481+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='To']
+2025-08-20T12:06:31.270589+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-20T12:06:36.704042+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='recipients']
+2025-08-20T12:06:44.121459+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[name='to']
+2025-08-20T12:06:49.473309+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[name='to']
+2025-08-20T12:06:54.813141+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='To']
+2025-08-20T12:07:00.112596+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-20T12:07:05.557886+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='recipients']
+2025-08-20T12:07:05.830984+0100 | ERROR    | src.core.email_agent:_execute_steps_with_recovery:128 - ✗ Step failed: Fill recipient: test@example.com - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[name='to']
+2025-08-20T12:20:00.439464+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-20T12:20:11.479836+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-20T12:20:19.511653+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-20T12:20:25.345602+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T12:20:31.185965+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-20T12:20:37.027641+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .wO input
+2025-08-20T12:20:52.916517+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input.agP.aFw
+2025-08-20T12:20:58.717091+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [role='combobox']
+2025-08-20T12:21:06.695194+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-20T12:21:12.521578+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T12:21:18.654348+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-20T12:21:24.617620+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .wO input
+2025-08-20T12:28:04.845888+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-20T12:28:15.710240+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-20T12:28:23.706179+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-20T12:28:29.960356+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T12:28:35.790523+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-20T12:28:41.737544+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-20T12:28:47.632554+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='recipients']
+2025-08-20T12:28:55.344503+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-20T12:29:01.416723+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T12:29:07.246605+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-20T12:29:13.107750+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-20T12:31:26.104567+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-20T12:31:37.157421+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-20T12:31:45.389974+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-20T12:31:51.291132+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T12:31:57.209268+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-20T12:32:03.151922+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-20T12:32:09.477259+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='recipients']
+2025-08-20T12:32:17.397065+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-20T12:32:23.271394+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T12:32:29.095662+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-20T12:32:35.409427+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-20T12:32:41.359905+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='recipients']
+2025-08-20T12:32:49.173805+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-20T12:32:55.031124+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T12:33:01.398244+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-20T12:33:07.319752+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-20T12:33:13.153165+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='recipients']
+2025-08-20T12:33:14.038183+0100 | ERROR    | src.core.email_agent:_execute_steps_with_recovery:131 - ✗ Step failed: Fill recipient: test@example.com - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-20T12:35:08.591411+0100 | ERROR    | src.core.browser:navigate_to:84 - Failed to navigate to https://mail.google.com: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://mail.google.com/", waiting until "networkidle"
+
+2025-08-20T12:35:08.593826+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Navigate to Gmail': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://mail.google.com/", waiting until "networkidle"
+
+2025-08-20T12:35:38.429821+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-20T12:35:49.348120+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-20T12:35:57.466956+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-20T12:36:03.328415+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T12:36:09.117975+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-20T12:36:15.004816+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-20T12:36:21.022813+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='recipients']
+2025-08-20T12:36:28.870630+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-20T12:36:34.803204+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T12:36:40.613081+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-20T12:36:46.475231+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-20T12:36:52.312703+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='recipients']
+2025-08-20T12:37:00.515189+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-20T12:37:06.271877+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T12:37:12.261441+0100 | ERROR    | src.core.browser:execute_step:126 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-20T12:39:25.798749+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-20T12:39:36.604286+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-20T12:39:44.565443+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-20T12:39:50.392562+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T12:39:56.278024+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-20T12:40:02.047713+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-20T12:44:44.860628+0100 | ERROR    | src.core.browser:navigate_to:80 - Failed to navigate to https://mail.google.com: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://mail.google.com/", waiting until "networkidle"
+
+2025-08-20T12:44:44.862253+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Navigate to Gmail': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://mail.google.com/", waiting until "networkidle"
+
+2025-08-20T12:45:14.784288+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click send button': Element not found: div[data-tooltip='Send']
+2025-08-20T12:45:30.189849+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click send button': ElementHandle.click: Timeout 5000ms exceeded.
+Call log:
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    9 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 500ms
+
+2025-08-20T12:48:15.473938+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click send button': Element not found: div[data-tooltip='Send']
+2025-08-20T12:48:30.935473+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click send button': ElementHandle.click: Timeout 5000ms exceeded.
+Call log:
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    9 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 500ms
+
+2025-08-20T12:57:25.059822+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click send button': Element not found: [role='button'][data-tooltip='Send ⌘Enter']
+2025-08-20T12:57:40.620586+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click send button': ElementHandle.click: Timeout 5000ms exceeded.
+Call log:
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    9 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 500ms
+
+2025-08-20T13:08:17.882006+0100 | ERROR    | src.core.email_agent:execute_action:91 - Email automation failed: 1 validation error for ActionStep
+selector
+  Field required [type=missing, input_value={'action': 'press', 'valu...rtcut', 'timeout': 1000}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+2025-08-20T13:08:27.986294+0100 | ERROR    | src.core.email_agent:execute_action:91 - Email automation failed: 1 validation error for ActionStep
+selector
+  Field required [type=missing, input_value={'action': 'press', 'valu...rtcut', 'timeout': 1000}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+2025-08-20T13:09:51.097589+0100 | ERROR    | src.core.email_agent:execute_action:91 - Email automation failed: 1 validation error for ActionStep
+selector
+  Field required [type=missing, input_value={'action': 'press', 'valu...rtcut', 'timeout': 1000}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+2025-08-20T13:14:24.826022+0100 | ERROR    | src.core.email_agent:execute_action:91 - Email automation failed: 1 validation error for ActionStep
+selector
+  Field required [type=missing, input_value={'action': 'press', 'valu...rtcut', 'timeout': 1000}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+2025-08-20T13:18:48.614568+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-20T13:18:59.647605+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-20T13:19:08.199668+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: [aria-label='To recipients']
+2025-08-20T13:19:14.330017+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T13:19:20.289182+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: .aoD input
+2025-08-20T13:19:26.492955+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: input[placeholder*='recipients']
+2025-08-20T13:19:32.604033+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: textarea[aria-label*='recipients']
+2025-08-20T13:19:40.775577+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: [aria-label='To recipients']
+2025-08-20T13:19:46.860471+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T13:19:52.810636+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: .aoD input
+2025-08-20T13:19:58.897335+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: input[placeholder*='recipients']
+2025-08-20T13:20:04.914180+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: textarea[aria-label*='recipients']
+2025-08-20T13:24:34.039045+0100 | ERROR    | src.core.browser:navigate_to:80 - Failed to navigate to https://mail.google.com: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://mail.google.com/", waiting until "networkidle"
+
+2025-08-20T13:24:34.041196+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Navigate to Gmail': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://mail.google.com/", waiting until "networkidle"
+
+2025-08-20T13:53:24.226563+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-20T13:53:35.050357+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-20T13:53:43.114107+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: [aria-label='To recipients']
+2025-08-20T13:53:49.118197+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T13:53:54.906989+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: .aoD input
+2025-08-20T13:54:00.797052+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: input[placeholder*='recipients']
+2025-08-20T13:54:06.624406+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: textarea[aria-label*='recipients']
+2025-08-20T13:54:14.350706+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: [aria-label='To recipients']
+2025-08-20T13:54:20.228929+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-20T13:54:26.033605+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: .aoD input
+2025-08-20T13:54:31.930138+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: input[placeholder*='recipients']
+2025-08-20T13:54:37.730448+0100 | ERROR    | src.core.browser:execute_step:122 - Failed to execute step 'Fill recipient: favorekwe@gmail.com': Element not found: textarea[aria-label*='recipients']

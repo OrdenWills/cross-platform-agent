@@ -1,0 +1,317 @@
+[
+  {
+    "name": "DefaultAnchorMailbox",
+    "value": "0003000019668A18@84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa",
+    "domain": "outlook.live.com",
+    "path": "/mail/0/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "O365Consumer",
+    "value": "1",
+    "domain": "outlook.live.com",
+    "path": "/mail/0/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "SuiteServiceProxyKey",
+    "value": "DFjqxIVwx+qajgK2bRiwNhTc6gx5+z9PdLkGUpIo2vQ=&IjreSsT/mLvekenIttuN6Q==",
+    "domain": "outlook.live.com",
+    "path": "/mail/0/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "X-OWA-CANARY",
+    "value": "KuLqCR8TfI4AAAAAAAAAACBpon1p4d0YCvTe7-NuciltZDzZ4tSsBt2IVaTtpvHDkEJKZcTy1DM.",
+    "domain": "outlook.live.com",
+    "path": "/mail/0/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "MicrosoftApplicationsTelemetryDeviceId",
+    "value": "533f003d-5bd1-4f15-a658-5870364af07c",
+    "domain": "outlook.live.com",
+    "path": "/mail/0",
+    "expires": 1787395902,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "MicrosoftApplicationsTelemetryFirstLaunchTime",
+    "value": "2025-08-22T10:51:42.446Z",
+    "domain": "outlook.live.com",
+    "path": "/mail/0",
+    "expires": 1787395902,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "PPLState",
+    "value": "1",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": 1789557696.057854,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "MSPAuth",
+    "value": "Disabled",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": 1789555695.349486,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "MSPProf",
+    "value": "Disabled",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": 1789555695.349579,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "NAP",
+    "value": "V=1.9&E=1f3a&C=1VwTW2yKUf6h5-uyGyKS8y02UoSBT6Bhv9gpTPCnjnCjXtZ1VZ3dbA&W=1",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": 1764530497.405923,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "ANON",
+    "value": "A=482FC0E1A31911D36C8F3E51FFFFFFFF&E=1f94&W=1",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": 1773166897.405812,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "WLSSC",
+    "value": "EgAoAgMAAAAMgAAArwAB6U8l9xdaZQ+tIKAbPcRLNCn7g/YU06llIuZZaobG49WEF9y/jGtsxxNy0b/MqG+ajK4K8ndXG09mxM8dEyWWxQdmEdnZd0JUpy3HRpHLSc+ZRZtqS8YVXa/zZze+wN1AWPCNoY3OIiNIgJV4N3fO26ISIeUfbRSZP1jcD9hfc7XK7gXJXaH01CU/g0p3HIYbhYiz3+pfNAyLhq4O5KDKLXiA7YgA4gUVOa30ZUm1kNjV8xUiynOWoSW8BeVlRYLm1+rnQJZLYW+l7whqCSuCw13AZSRGW5t2AyERWi6J+FrMn3b4XC8xoUKE9gf8WeVJ5zGPv5gNeiCpNPymoQqNbRcBgQAXAQAAAwAYimYZ7kqoaJE4qGgQJwAAChCgABgUAG1hb2JpZWt3ZUBnbWFpbC5jb20AWgAAIG1hb2JpZWt3ZSVnbWFpbC5jb21AcGFzc3BvcnQuY29tAAAABk5HAAAAAAAABAkCAACPt1VAAAZBAARBZG9sAAhjaGltYW9iaQAAAAAAAAAAAAAAAAAAAAAAAGoptOIkUb9zAADuSqhokd8eaQAAAAAAAAAAAAAAAA8AMTM1LjEyOS4xMjQuNjgABQEAAAAAAAAAAAAAAAAQBAAAAAAAAAAAAAAAAAAAAKT7DBQ/F/FDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAA",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": 1789555695.350065,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "mkt",
+    "value": "en-US",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": 1787356801.276776,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "mkt1",
+    "value": "en-US",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "ClientId",
+    "value": "878D145BFC854CFABBDC7C664BF37CDF",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": 1787395733.758198,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "exchangecookie",
+    "value": "40e6beac8fbd44a199de6d9b9d8ee956",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "RpsCsrfState.zCBZ7vo2xowwadH8R-BOq3i4qCV2K_CulCvUKDahHRs",
+    "value": "d14eec98-0766-30d6-8af7-74c15715e49b",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "orgName",
+    "value": "gmail.com",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "domainName",
+    "value": "",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "MH",
+    "value": "MSFT",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": 1758453697.405649,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "UC",
+    "value": "5a9a596eb5a44032a6e9b1ba4c982c2a",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "RoutingKeyCookie",
+    "value": "v2:XLiWVCkgY31YseB0a2gXVGp%2bdSl6ExclEKs4BBhwJvc%3d:00030000-1966-8a18-0000-000000000000@outlook.com",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": 1758451736.276656,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "msal.cache.encryption",
+    "value": "%7B%22id%22%3A%220198d165-60b9-7411-b124-2a10b6cbfa54%22%2C%22key%22%3A%22doMI1HWCskVVP5NoxJ8utJLUBrDRoyICmflbVhdBZ70%22%7D",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "amsc",
+    "value": "r2DznrEgUye1qPnL8kKuHNN+KxPp9gaOlNQuAX60lV1uRDmc6KeeUzyPb/9WGlqzeVHnxOx6lXcQsrvHdW9KpgHT3GryR6mznSBfel9Mz8tM8jdEb0vlHXw9fv5sak2WZTzcjyQxB5p+tqCAAtWwVBGWRjOj6ZuT2PIUBHgo13sJJMjJiCdvEuTzejwWikSKohOlxjc9etz1zLD7ijSQMsplNVcCYKt1CXs1eyAGVeG1UGmQdHuFoikZ8TK36bvZnBNDRSUGc3G8iZAFqp1gPG+EjQgZd8GxtYUwnJXF9CL3PUcL6lW5yPgUrH9kD1sB:2:3c",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "mkt",
+    "value": "en-US",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "MSFPC",
+    "value": "GUID=43ec377a8da1430c80d5335f960682bf&HASH=43ec&LV=202507&V=4&LU=1753777126283",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": 1787397705.672611,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "ShCLSessionID",
+    "value": "1755859845204_0.8770560401068304",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "MUID",
+    "value": "1463A66ECFF96DD81E3EB03ECEE46C5C",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": 1789555854.198199,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "CopyLiveIdAuthCookieFromBE",
+    "value": "Set-Cookie%3a+RPSSecAuth%3d%3b+path%3d%2f%3b+domain%3dlive.com%3b+expires%3dThu%2c+30-Oct-1980+16%3a00%3a00+GMT%3b+Secure%3b+SameSite%3dNone%0d%0aSet-Cookie%3a+RPSClearCT%3d%3b+path%3d%2f%3b+domain%3dlive.com%3b+expires%3dThu%2c+30-Oct-1980+16%3a00%3a00+GMT%3b+Secure%3b+SameSite%3dNone%0d%0a",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "fptctx2",
+    "value": "taBcrIH61PuCVH7eNCyH0I1otfYAPn9VOPY9aMX8tO0C9ve3zaHSRKCvbk3ojrt7yrmt7Zc%252b1ZsBHNopi%252fgw9S8RMB%252fRye%252bxXejWitcu8etWJkID%252f%252be8lhijLODC2V4OYOtFs2w6pelizAdV2IRpwAkkKP%252bdQ2cMQd9HUUDu05VBHfVtt0v7dP1jZOFpFQWW4Pu0ZtJDYYuW8DYdYt2wLbi%252bM9n%252fbc9zI5VhixakujXpiWH25ASvpQyw%252bJBOLwF5L1VElmGM0Ur5MsGaKtC5%252fB9Ok%252bGX0XSehXhts2%252bXDWoEiMaa%252bV4nsO7PQHnbrHGDODAPS26LUkAAYZ5F%252fiP%252flQ%253d%253d",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "LI",
+    "value": "1:ZFQS9Tld%2fDP3yzfxOYZBTFrbRO%2bwHQ4IC9xY1wgUL3E%3d:H4sIAAAAAAAEAGNkYGBgZIAAViib0QDEE85NzE/KTM0uT3VIz03MzNFLzs9lAokbGekbWOgbGRiZKhgaWhkZWhmbMYN0GbIASZaQotJUANfrJXZVAAAA",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "RPSSecAuth",
+    "value": "FAB2ARTOI7zwzAvBeySR%2BcOaZ7S7jFVbVA5mAAAMgAAAEFFO9shQdSp11qlSyvotGUIgASTCZLOtxSLn/IvEqpZO6IRXR5mpfDeiQbBON61pCatUC7fF/%2BTikryBN1UwR9baG3ZcqHShAryjdRR7uYuah%2B3UyUHkW9Kn60of%2BD2ihljOYEJvN%2BOnNULKvjdpLHuIc9oZo/atwJ8qCWbrn9pFb/japuM8TF%2B2R5iaN/LoTH0xtX0zEpsVJiWAZI1yiSlrJmNMc%2Bs/6Qe0eqn9NsT2HyaYVFmQcfN2tZHB9pOSq4Ri%2BMxBfNARmyvboy6y8R%2BbXgZUQeY/y5Scby4SJBzZnSvg9dw/Y3qv2wuYfs05Q3hJE3YugmA7UCejeHov8KEZagCHMIJeElMqpF9J/gO4ALIZ0bkvtYcwhEtEYA1Cw/Jr55a7gaEFubUpGoTe2DjruSAA7dnadkDMs8RpvztG5LjVzyolyAFj5e1Jp6t%2BpOtCh%2B0%3D",
+    "domain": ".live.com",
+    "path": "/",
+    "expires": 1758453697.405521,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "OptInH",
+    "value": "YH66SGrvKrjQsA1lOxThKwHiTzyiwqD5hqHfr8qFq9A+&vkBZUJvtCs9lLBg4dDfNWp49SnUAV8-MQ0MmHZwUOps",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": 1763637696.796841,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "X-OWA-RedirectHistory",
+    "value": "AkWK5rsBjyPNDm7h3Qg|AsmKpuYBA9WgDm7h3Qg|AhR7n8MBxl2rCW7h3Qg",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": 1755883416.796967,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "DefaultAnchorMailbox",
+    "value": "PUID:0003000019668A18@84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa",
+    "domain": "outlook.live.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true
+  }
+]

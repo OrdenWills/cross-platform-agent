@@ -1,0 +1,67 @@
+Case Study #2: Alternate General Challenge: Cross-Platform Action Agent Using LLM + Browser Automation
+Scenario:
+Modern web-based services have highly variable UIs — but users often want to automate similar workflows across them (e.g.,
+sending an email, uploading a document, submitting a form). You're designing a prototype system that can perform a single
+generic user goal (like sending an email) across multiple service providers with different UI layouts.
+You can use tools such as:
+▪ LLM Agents for instruction following / reasoning (mocked or real)
+▪ Browser automation tools such as nano-browser, playwright, selenium, puppeteer, or a custom wrapper
+▪ (Optional) RAG, DOM-tree parsing, or screenshot-to-instruction bridging
+Challenge Objective:
+Design and implement a simple agent-enabled automation that can execute a single goal-oriented task across multiple web
+UIs.
+Task Options (choose one or propose your own):
+1. Send an email using both Gmail Web and Outlook Web.
+2. Upload a document to both Google Drive and Dropbox.
+3. Schedule a meeting via both Google Calendar and Outlook Calendar.
+4. Submit a support ticket on two different platforms (e.g., Zendesk and Freshdesk).
+5. Post a message on two different forums or communities (e.g., Reddit and Discourse).
+Required Features:
+1. Accept a natural language instruction (e.g.,
+“Send an email to Alice about the meeting at 2pm”).
+2. Use an LLM or mocked reasoning function to:
+□ Interpret the instruction
+□ Identify form fields or buttons in the target
+UI
+□ Generate DOM interaction steps
+3. Use browser automation to:
+□ Launch the browser
+□ Navigate to the service (Gmail, Outlook,
+etc.)
+□ Authenticate (mock or real)
+□ Execute the UI actions
+4. Support at least two providers with differing DOM
+structures.
+5. Abstract the provider-specific logic behind a
+unified interface.
+Stretch Goals (Optional but encouraged):
+▪ Automatically recover from minor DOM structure
+changes using heuristics or vision-based methods
+▪ Use DOM-tree + LLM prompt chaining to match
+fields dynamically
+▪ Allow the agent to analyze screenshots or HTML
+to reason about UI
+▪ Log each step (e.g., “Clicked Compose”, “Filled
+subject field”)
+▪ Build a “Generic UI Agent” class that works
+across services with minimal per-provider config
+▪ Add a CLI or FastAPI endpoint that takes
+commands like:
+bash
+CopyEdit
+python agent.py "send email to joe@example.com
+saying 'Hello from automation'
+
+Evaluation Criteria:
+▪ Agent architecture and generalization ability
+▪ DOM parsing and automation reliability
+▪ Use of LLM for UI intent inference
+▪ Abstraction and modularity of per-provider logic
+▪ Logging and recoverability
+▪ Thoughtfulness in handling edge cases (e.g., auth,
+field not found)
+Inspiration / Framing Hints:
+You can imagine this as building a “universal web action agent” — a system that could plug into multiple frontends and
+understand how to complete a user task even across unfamiliar interfaces.
+If building the real agent is too complex for the timebox, candidates can focus on a mocked or conceptual implementation
+that shows clear design reasoning and basic browser interaction.

@@ -1,0 +1,13 @@
+2025-08-22T13:15:24.136362+0100 | ERROR    | src.core.browser:launch_browser:91 - Failed to launch browser: BrowserType.launch() got an unexpected keyword argument 'user_agent'
+2025-08-22T13:15:24.136848+0100 | ERROR    | src.core.email_agent:execute_action:94 - Email automation failed: BrowserType.launch() got an unexpected keyword argument 'user_agent'
+2025-08-22T13:24:40.676869+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-22T13:24:51.632720+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-22T13:24:59.658258+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-22T13:30:23.654275+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
+2025-08-22T13:30:34.995061+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Click compose button': Element not found: [data-tooltip='Compose']
+2025-08-22T13:30:42.973356+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Fill recipient: test@example.com': Element not found: [aria-label='To recipients']
+2025-08-22T13:30:48.796614+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[role='combobox'][aria-autocomplete='list']
+2025-08-22T13:30:54.608302+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Fill recipient: test@example.com': Element not found: .aoD input
+2025-08-22T13:31:00.386224+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Fill recipient: test@example.com': Element not found: input[placeholder*='recipients']
+2025-08-22T13:31:06.265573+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Fill recipient: test@example.com': Element not found: textarea[aria-label*='recipients']
+2025-08-22T13:40:37.613332+0100 | ERROR    | src.core.browser:execute_step:146 - Failed to execute step 'Click compose button': Element not found: div[gh='cm']
